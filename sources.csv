@@ -1,0 +1,6 @@
+file,url,sha256
+A008RD3Q086SBEA.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=A008RD3Q086SBEA,99b684d94b71833848472bb6b63ba3aa08b2acca635730cde19e634eddd49893
+GDPC1.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPC1,f7b5194e63855ae6fa2b9aa7283ada764d3f1437884ab89dbafca4e13f1e0f79
+GDPDEF.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=GDPDEF,d6225260f5085dda5478aa736f24ed9b353867f5047f04e83296a1c52ffa1f8e
+PNFI.csv,https://fred.stlouisfed.org/graph/fredgraph.csv?id=PNFI,ffce3db32115cabf541c505e247add37c90dc1c3da94c9c4b04ebd84ac32d776
+jk.csv,https://raw.githubusercontent.com/marekjarocinski/jkshocks_update_fed/main/shocks_fed_jk_m.csv,61f98ad4a10b27923abf8da39d6466351189fb922a3bbc4f798a0052615b4c86
